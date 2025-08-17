@@ -1,0 +1,212 @@
+* {
+    font-family: "Libertinus Math", system-ui;
+    margin: 0px;
+    padding: 0px;
+    /* border: 1px solid; */
+}
+body{
+    background-color: rgb(230, 236, 225);
+}
+
+
+.header {
+    /* display: flex; */
+    justify-content: space-between;
+    padding-right: 70px;
+    background-image: url(https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-repeat: no-repeat;
+    width: 96%;
+    height: 700px;
+    background-size: cover;
+
+
+}
+
+.navbar {
+    display: flex;
+    justify-content: right;
+    margin-left: 700px;
+    padding: 30px;
+    height: 30px;
+    
+}
+
+
+.navbar a {
+    font-size: 20px;
+    color: rgb(176, 255, 185);
+    text-decoration: none;
+    font-weight: bold;
+   margin: 20px;
+   padding: 15px;
+    background-color: rgba(31, 105, 69, 0.396);
+    border-radius: 50px;
+    /* padding-left: 30px; */
+    width: 100px;
+    height: 20px;
+    text-align: center;
+}
+
+.navbar a:hover{
+    color: black;
+}
+.heading{
+   
+    margin-top: 40px;
+    margin-left: 500px;
+}
+#head1{
+    font-style: oblique;
+    font-size: 150px;
+    width: 300px;
+    height:80px;
+    padding-bottom: 40px;
+
+
+    /* background-color: aliceblue; */
+
+}
+#ra{
+    color: white;
+     /* background-color: rgb(159, 190, 59); */
+      padding-right: 10px;
+
+      
+}
+#au{
+    color: rgb(159, 190, 59);
+    /* background-color: rgba(255, 255, 255, 0.589); */
+
+}
+#head2{
+    font-style:italic;
+    font-size: 40px;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+
+.row{
+    display: flex;
+    padding-top:100px;
+    margin-left: 50px;
+    
+    
+}
+
+.c1{
+    text-align: justify;
+    padding-left:60px;
+    padding-right: 60px;
+    font-size: 25px;
+    padding-top: -100px;
+}
+#imgmike{
+    border-radius: 10px;
+    padding-top: 150px;
+}
+#auraent{
+    text-align: center;
+    padding-bottom: 100px;
+    padding-top: -100px;
+    font-size: 80px;
+}
+
+#btn1{
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: rgb(121, 228, 54);
+    color: black;
+    border-radius: 20px;
+    margin-top: 50px;
+}
+#btn1:hover{
+        color: darkgreen;
+
+
+}
+.vdo{
+   padding-left: 250px;
+   padding-top: 100px;
+}
+.row1{
+    display: flex;
+    justify-content: space-between;
+    padding: 80px;
+}
+.col1{
+    font-size: 30px;
+    font-weight: 500;
+    font-style: oblique;
+    
+}
+.col1 h3{
+    font-size: 20px;
+    font-weight: 400;
+}
+.col1 h3:hover{
+    color:  rgb(121, 228, 54) ;
+}
+.col1:hover{
+    color:  rgb(121, 228, 54) ;
+}
+
+/* responsivee----- */
+
+#check{
+    display: none;
+}
+.icons{
+    font-size: 1.8rem;
+    text-decoration: none;
+    color: black;
+    font-weight: 800;
+    position: absolute;
+    right: 5%;
+    display: none;
+}
+
+@media(max-width:992px){
+    .header{
+        padding: 50px 30px;
+    }
+    .navbar a{
+        font-size: 0.9rem;
+    }
+
+    .icons{
+        display: flex;
+    }
+    #cancel{
+        display: none;
+    }
+    .navbar{
+        position: absolute;
+        top: 100px;
+        left: 0;
+        background-color: rgb(103, 190, 103);
+        width: 500px;
+        display: none;
+    }
+    .navbar a{
+        display: block;
+        font-size: 1rem;
+        margin: 1rem 0px;
+        text-align: center;
+    }
+    #vdo{
+        width: 300px;
+        height: 200px;
+    }
+}
+#check:checked~.icons #menu{
+   display: none;
+}
+#check:checked~.icons #cancel{
+    display: block;
+}
+#check:checked~.navbar{
+    display: block;
+    height: auto;
+}
